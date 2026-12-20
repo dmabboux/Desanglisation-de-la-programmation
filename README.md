@@ -10,7 +10,11 @@ Nouvelle initiative pour la paix dans le monde, promouvant un nouveau paradigme 
 Désanglisation de la Programmation (DP)
 
 Le projet se poursuit sur les liens suivants :
+
 Page Web : https://program.toile-libre.org/DP/index.htm
+
 Page Facebook : https://www.facebook.com/profile.php?id=61595835127010
+
 Groupe Facebook : https://www.facebook.com/groups/1090834697158068
+
 Communauté Redit : https://www.reddit.com/r/Desanglisation_Prog/
